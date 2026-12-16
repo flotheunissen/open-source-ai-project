@@ -94,3 +94,11 @@ Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+### Checking a nested project
+
+Checks are relative to the directory you select. For a monorepo, run the
+analyzer on each package you want to score. A README in a subpackage does
+not count toward the parent directory's score. Supported names are
+`README.md`, `README.rst`, `README`, `LICENSE`, `LICENSE.md` and `LICENSE.txt`.
+Filename matching follows the local filesystem's case rules.
