@@ -20,7 +20,7 @@ A project can be useful and still be difficult for new contributors to understan
 
 - Eight deterministic repository-structure checks.
 - Weighted health score from 0 to 100, with grades A–D.
-- Human-readable Markdown report.
+- Human-readable Markdown and standalone HTML reports.
 - JSON output for scripts and automation.
 - Local-first operation: no source files are uploaded and no network calls are made.
 - Automated tests and a GitHub Actions workflow.
@@ -46,11 +46,12 @@ python -m pip install -e ".[dev]"
 repopilot .
 ```
 
-Save a Markdown report or generate JSON:
+Save a Markdown, JSON, or offline HTML report:
 
 ```bash
 repopilot . --output report.md
 repopilot . --json --output report.json
+repopilot . --html --output report.html
 ```
 
 Run checks:
@@ -87,7 +88,7 @@ Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING
 
 - [ ] Optional GitHub API integration for public repository metadata.
 - [ ] Configurable checks for different languages and project types.
-- [ ] HTML report output from the CLI.
+- [x] HTML report output from the CLI.
 - [ ] Baseline comparison between report runs.
 - [ ] Extensible interface for community-maintained checks.
 
